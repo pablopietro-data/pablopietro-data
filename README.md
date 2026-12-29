@@ -32,7 +32,7 @@ Hoje estou construindo projetos públicos de dados para mostrar esse trabalho de
 
 Um projeto de análise de dados sobre as 570 partidas do Flamengo no Brasileirão entre 2012 e 2026: pontos por temporada, aproveitamento comparado à média da liga, retrospecto contra cada adversário, comparação com os rivais, forma ao longo do tempo e recordes do período.
 
-[![Dashboard](https://img.shields.io/badge/📊_Abrir_o_dashboard-E30613?style=for-the-badge)](https://pablopietro87.github.io/flamengo-em-numeros/)
+[![Dashboard](https://img.shields.io/badge/📊_Abrir_o_dashboard-E30613?style=for-the-badge)](https://pablopietro-data.github.io/flamengo-em-numeros/)
 
 **O que tem dentro:**
 - Coleta e tratamento de dados abertos de resultados, com o CSV versionado no repositório.
@@ -40,7 +40,7 @@ Um projeto de análise de dados sobre as 570 partidas do Flamengo no Brasileirã
 - Gráficos e um dashboard interativo, gerados por script, sem retrabalho manual.
 - Análise reproduzível: rodar o script de novo tem que dar o mesmo número.
 
-[📁 Ver o código do projeto](https://github.com/PabloPietro87/flamengo-em-numeros)
+[📁 Ver o código do projeto](https://github.com/pablopietro-data/flamengo-em-numeros)
 
 *Mais projetos em construção.*
 
