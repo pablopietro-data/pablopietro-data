@@ -28,17 +28,45 @@ Hoje estou construindo projetos públicos de dados para mostrar esse trabalho de
 
 ### 🚀 Projeto em destaque
 
+#### 💸 Pix em Números
+
+Análise da evolução do Pix desde 2020 e comparação com cartão de crédito, débito, boleto e TED, usando dados abertos do Banco Central.
+
+[![Dashboard](https://img.shields.io/badge/📊_Abrir_o_dashboard-00AEEF?style=for-the-badge)](https://pablopietro-data.github.io/pix-em-numeros/)
+
+**O que tem dentro:**
+
+- Série mensal do Pix e comparação trimestral com cartões, respeitando a granularidade publicada.
+- Métricas de volume, valor, participação e ticket médio.
+- Dados brutos versionados e scripts para reproduzir tabelas e gráficos.
+
+[📁 Ver o código do projeto](https://github.com/pablopietro-data/pix-em-numeros)
+
+#### 📈 Focus em Números
+
+Comparação das medianas do Boletim Focus para IPCA, Selic, câmbio e PIB com os resultados observados, por horizonte de projeção.
+
+[![Dashboard](https://img.shields.io/badge/📊_Abrir_o_dashboard-0066CC?style=for-the-badge)](https://pablopietro-data.github.io/focus-em-numeros/)
+
+**O que tem dentro:**
+
+- MAE, RMSE e viés por horizonte de projeção.
+- Resultados anuais e distribuição dos erros.
+- Dados brutos versionados e scripts para reproduzir métricas e gráficos.
+
+[📁 Ver o código do projeto](https://github.com/pablopietro-data/focus-em-numeros)
+
 #### ⚽ Flamengo em Números
 
-Um projeto de análise de dados sobre as 570 partidas do Flamengo no Brasileirão entre 2012 e 2026: pontos por temporada, aproveitamento comparado à média da liga, retrospecto contra cada adversário, comparação com os rivais, forma ao longo do tempo e recordes do período.
+Análise das 570 partidas do Flamengo na Série A entre 2012 e 2026: pontos, desempenho por temporada e confrontos diretos.
 
 [![Dashboard](https://img.shields.io/badge/📊_Abrir_o_dashboard-E30613?style=for-the-badge)](https://pablopietro-data.github.io/flamengo-em-numeros/)
 
 **O que tem dentro:**
-- Coleta e tratamento de dados abertos de resultados, com o CSV versionado no repositório.
-- Métricas calculadas do zero: classificação, aproveitamento, média da liga, confrontos diretos.
-- Gráficos e um dashboard interativo, gerados por script, sem retrabalho manual.
-- Análise reproduzível: rodar o script de novo tem que dar o mesmo número.
+
+- Classificação e aproveitamento comparados à média da liga.
+- Confrontos por adversário e métricas por temporada.
+- Dados versionados e script para reproduzir tabelas e gráficos.
 
 [📁 Ver o código do projeto](https://github.com/pablopietro-data/flamengo-em-numeros)
 
