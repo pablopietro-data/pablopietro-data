@@ -30,12 +30,12 @@ Análise da evolução do Pix desde 2020 e comparação com cartão de crédito,
 Dashboard: https://pablopietro-data.github.io/pix-em-numeros/
 Código: https://github.com/pablopietro-data/pix-em-numeros
 
-### Conciliação Financeira
+### Conciliador
 
 Motor de conciliação que cruza venda, arquivo do acquirer e extrato bancário em três vias, com MDR conferido contra o contrato, repasse em lote, chargeback e tolerância de centavos. Faz também a baixa automática de contas a pagar e a receber contra o extrato, gera o relatório de exceções com impacto e prioridade, e mede a taxa de conciliação automática. Os dados são sintéticos, gerados por script com os defeitos plantados de propósito para o motor encontrar.
 
-Dashboard: https://pablopietro-data.github.io/conciliacao-financeira/
-Código: https://github.com/pablopietro-data/conciliacao-financeira
+Dashboard: https://pablopietro-data.github.io/conciliador/
+Código: https://github.com/pablopietro-data/conciliador
 
 ### Focus em Números
 
